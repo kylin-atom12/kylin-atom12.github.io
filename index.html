@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>kylin-atom12 — Developer Portfolio</title>
+  <meta
+    name="description"
+    content="Personal portfolio and developer showcase of kylin-atom12 — building resilient web applications, developer tools, and interactive systems."
+  />
+  <meta name="theme-color" content="#090b10" />
+  <meta property="og:title" content="kylin-atom12 — Developer Portfolio" />
+  <meta
+    property="og:description"
+    content="Building resilient web applications, developer tools, and interactive systems."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kylin-atom12.github.io/" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>
+    // Enable reveal transitions only when JS runs so content stays visible without JS
+    document.documentElement.classList.add("js-enabled");
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient background layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--top" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--side" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="kylin-atom12 home">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span class="brand-text">kylin-atom12</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#stack" class="nav-link">Stack</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://github.com/kylin-atom12"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-ghost btn-sm"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+            />
+          </svg>
+          <span>GitHub</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav-mobile" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#stack" class="mobile-link">Stack</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a
+        href="https://github.com/kylin-atom12"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="mobile-link"
+      >
+        GitHub Profile ↗
+      </a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to collaborations &amp; new builds</span>
+          </div>
+
+          <h1 class="hero-title reveal">
+            Crafting fast, resilient
+            <span class="gradient-text">software &amp; interfaces</span>.
+          </h1>
+
+          <p class="hero-subtitle reveal">
+            Hi, I’m <strong>kylin-atom12</strong> — a software developer focused on clean
+            architecture, responsive web applications, and thoughtful developer tooling.
+            I build products from first principles with clarity and craft.
+          </p>
+
+          <div class="hero-cta reveal">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+
+          <dl class="hero-metrics reveal">
+            <div class="metric">
+              <dt>Focus</dt>
+              <dd>Full-Stack &amp; UI Systems</dd>
+            </div>
+            <div class="metric">
+              <dt>Approach</dt>
+              <dd>Zero-bloat, fast shipping</dd>
+            </div>
+            <div class="metric">
+              <dt>Base</dt>
+              <dd>kylin-atom12.github.io</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Interactive Terminal Card -->
+        <aside class="hero-terminal reveal" aria-label="Developer profile terminal card">
+          <div class="terminal-bar">
+            <div class="terminal-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="terminal-title">profile.json</span>
+            <button
+              type="button"
+              class="copy-chip"
+              data-copy="https://github.com/kylin-atom12"
+              aria-label="Copy GitHub profile URL"
+            >
+              Copy URL
+            </button>
+          </div>
+
+          <pre class="terminal-body"><code><span class="tok-punc">{</span>
+  <span class="tok-key">"handle"</span><span class="tok-punc">:</span> <span class="tok-str">"kylin-atom12"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"role"</span><span class="tok-punc">:</span> <span class="tok-str">"Software Developer"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"interests"</span><span class="tok-punc">:</span> <span class="tok-punc">[</span>
+    <span class="tok-str">"Web Engineering"</span><span class="tok-punc">,</span>
+    <span class="tok-str">"Developer Tools"</span><span class="tok-punc">,</span>
+    <span class="tok-str">"AI Workflows"</span>
+  <span class="tok-punc">],</span>
+  <span class="tok-key">"principles"</span><span class="tok-punc">:</span> <span class="tok-punc">{</span>
+    <span class="tok-key">"performance"</span><span class="tok-punc">:</span> <span class="tok-bool">true</span><span class="tok-punc">,</span>
+    <span class="tok-key">"accessibility"</span><span class="tok-punc">:</span> <span class="tok-bool">true</span><span class="tok-punc">,</span>
+    <span class="tok-key">"cleanCode"</span><span class="tok-punc">:</span> <span class="tok-bool">true</span>
+  <span class="tok-punc">},</span>
+  <span class="tok-key">"status"</span><span class="tok-punc">:</span> <span class="tok-accent">"shipping"</span>
+<span class="tok-punc">}</span></code></pre>
+
+          <div class="terminal-footer">
+            <span class="mono-label">github.com/kylin-atom12</span>
+            <span class="live-badge" id="gh-status-badge">Connected</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">01 / About</span>
+          <h2 class="section-title">Engineering with clarity and restraint.</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="spotlight-card about-card reveal">
+            <h3>How I Build</h3>
+            <p>
+              I care deeply about the seam between systems engineering and user experience.
+              Whether designing a minimal static architecture or an interactive web tool,
+              I aim for predictable behavior, crisp visual hierarchy, and sub-second load times.
+            </p>
+          </article>
+
+          <article class="spotlight-card about-card reveal">
+            <h3>What I’m Exploring</h3>
+            <p>
+              Right now I’m focusing on modern browser primitives, lightweight reactive
+              interfaces without unnecessary complexity, and practical AI-assisted workflows
+              that keep developers firmly in control.
+            </p>
+          </article>
+
+          <article class="spotlight-card about-card reveal">
+            <h3>Open Source Mindset</h3>
+            <p>
+              I prefer readable codebases, clear documentation, and composable abstractions.
+              Every project on this site is structured so others can inspect, fork, and
+              build on top of it effortlessly.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="eyebrow">02 / Selected Work</span>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-desc">
+              A curated showcase of builds, experiments, and tools — plus live repositories
+              synced from GitHub.
+            </p>
+          </div>
+
+          <div class="filter-group" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+              All
+            </button>
+            <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">
+              Web
+            </button>
+            <button type="button" class="filter-btn" data-filter="tools" role="tab" aria-selected="false">
+              Tools
+            </button>
+            <button type="button" class="filter-btn" data-filter="systems" role="tab" aria-selected="false">
+              Systems
+            </button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="spotlight-card project-card reveal" data-category="web">
+            <div class="project-top">
+              <span class="project-tag">Web</span>
+              <a
+                href="https://github.com/kylin-atom12/kylin-atom12.github.io"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-ext"
+                aria-label="View repository for kylin-atom12.github.io"
+              >
+                Source ↗
+              </a>
+            </div>
+            <h3 class="project-title">kylin-atom12.github.io</h3>
+            <p class="project-summary">
+              Zero-dependency personal portfolio built with semantic HTML, modern CSS custom
+              properties, spotlight hover physics, and dynamic GitHub repository syncing.
+            </p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Vanilla JS</li>
+              <li>GitHub Pages</li>
+            </ul>
+          </article>
+
+          <article class="spotlight-card project-card reveal" data-category="tools">
+            <div class="project-top">
+              <span class="project-tag">Tools</span>
+              <a
+                href="https://github.com/kylin-atom12"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-ext"
+                aria-label="Explore CLI and developer utilities on GitHub"
+              >
+                GitHub ↗
+              </a>
+            </div>
+            <h3 class="project-title">CLI Workflow Toolkit</h3>
+            <p class="project-summary">
+              Modular command-line utilities for automating repository scaffolding, environment
+              checks, and repetitive local developer workflows.
+            </p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>Node.js</li>
+              <li>TypeScript</li>
+              <li>Shell</li>
+            </ul>
+          </article>
+
+          <article class="spotlight-card project-card reveal" data-category="systems">
+            <div class="project-top">
+              <span class="project-tag">Systems</span>
+              <a
+                href="https://github.com/kylin-atom12"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-ext"
+                aria-label="Explore API and service templates on GitHub"
+              >
+                GitHub ↗
+              </a>
+            </div>
+            <h3 class="project-title">Edge API Starter</h3>
+            <p class="project-summary">
+              Lightweight REST &amp; WebSocket service starter emphasizing strict request
+              validation, structured logging, and predictable latency under load.
+            </p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>Docker</li>
+            </ul>
+          </article>
+
+          <article class="spotlight-card project-card reveal" data-category="web">
+            <div class="project-top">
+              <span class="project-tag">Web</span>
+              <a
+                href="https://github.com/kylin-atom12"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-ext"
+                aria-label="Explore UI component primitives on GitHub"
+              >
+                GitHub ↗
+              </a>
+            </div>
+            <h3 class="project-title">Minimal UI Primitives</h3>
+            <p class="project-summary">
+              Accessible, keyboard-navigable interface primitives with dark-first design tokens,
+              fluid spacing scales, and reduced-motion support out of the box.
+            </p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>Design Tokens</li>
+              <li>CSS Grid</li>
+              <li>ARIA</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Live GitHub Repositories Feed -->
+        <div class="github-feed reveal" id="github-feed">
+          <div class="github-feed-header">
+            <div class="github-feed-title-wrap">
+              <span class="mono-label">Live GitHub Feed</span>
+              <p class="github-feed-note" id="github-feed-note">
+                Checking public repositories for <code>@kylin-atom12</code>…
+              </p>
+            </div>
+            <a
+              href="https://github.com/kylin-atom12?tab=repositories"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost btn-sm"
+            >
+              View All Repos ↗
+            </a>
+          </div>
+          <div class="github-repos-grid" id="github-repos-grid" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stack Section -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">03 / Capabilities</span>
+          <h2 class="section-title">Tech Stack &amp; Tooling</h2>
+        </div>
+
+        <div class="stack-grid">
+          <div class="spotlight-card stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">◇</div>
+            <h3>Frontend &amp; Design Systems</h3>
+            <p>Semantic markup, fluid CSS architecture, responsive layouts, and crisp micro-interactions.</p>
+            <ul class="pill-list">
+              <li>HTML5 / CSS3</li>
+              <li>JavaScript / TypeScript</li>
+              <li>React</li>
+              <li>Tailwind CSS</li>
+              <li>Accessibility</li>
+            </ul>
+          </div>
+
+          <div class="spotlight-card stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">◈</div>
+            <h3>Backend &amp; Data</h3>
+            <p>Clean service boundaries, typed APIs, relational data modeling, and pragmatic caching.</p>
+            <ul class="pill-list">
+              <li>Node.js</li>
+              <li>Python</li>
+              <li>REST / GraphQL</li>
+              <li>PostgreSQL</li>
+              <li>Redis</li>
+            </ul>
+          </div>
+
+          <div class="spotlight-card stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">⌘</div>
+            <h3>Workflow &amp; Deployment</h3>
+            <p>Reproducible environments, automated checks, and fast edge/static deployments.</p>
+            <ul class="pill-list">
+              <li>Git &amp; GitHub Actions</li>
+              <li>Docker</li>
+              <li>Linux / CLI</li>
+              <li>GitHub Pages</li>
+              <li>AI Dev Tools</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="spotlight-card contact-card reveal">
+          <div class="contact-copy">
+            <span class="eyebrow">04 / Connect</span>
+            <h2 class="section-title">Let’s build something sharp.</h2>
+            <p class="section-desc">
+              Have an interesting project, open-source idea, or collaboration in mind?
+              Reach out directly via email or connect on GitHub.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a href="mailto:lzhiyang0616@gmail.com" class="btn btn-primary">
+              <span>Email Me</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+            </a>
+
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-copy="lzhiyang0616@gmail.com"
+            >
+              Copy Email Address
+            </button>
+
+            <a
+              href="https://github.com/kylin-atom12"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+            >
+              @kylin-atom12 on GitHub ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        © <span id="current-year">2026</span> <strong>kylin-atom12</strong>. Built with clean HTML, CSS &amp; JS.
+      </p>
+      <a href="#top" class="footer-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Toast feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
